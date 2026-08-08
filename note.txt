@@ -1,0 +1,364 @@
+Type script:
+    TypeScript is an open-source programming language developed by Microsoft that extends JavaScript by adding static typing and other advanced features. It helps developers catch errors during development, improves code maintainability, and is compiled into plain JavaScript that runs in browsers and Node.js.
+ ->Better version of Javascript
+ ->with more features 
+
+ ->TypeScript is superset of Javascript
+ ->All features of Javascript
+ ->And extra features and functionalities
+
+
+ *Why TypeScript:
+  ->Static Typing or Define Data Type.
+  ->Improved Code maintainability.
+  ->Advanced features
+  ->Code Quality
+
+*Important TS features:
+ ->Define Data Type
+ ->Interfaces
+ ->Decorators
+ ->Generics
+ ->Namespaces
+ ->Type Inference
+ ->Advance Features.
+ ->Code Quality.
+
+ *To compile to js 
+  ->npx tsc app.ts --watch
+
+*What is Data Types:
+--------------------
+->Data types in TypeScript specify what kind of value a variable can hold, such as string, number, boolean, array, object, etc. They provide type safety and reduce errors during development
+ ->Categories of Data types:
+    ->Primitive Types 
+    ->Object Types
+    ->Special Types
+    ->Advanced Types
+    ->Function Types
+
+->Primitive : inbuild data type in TS, 
+    ->number
+    ->string
+    ->boolean
+    ->null
+    ->undefined
+    ->bigint
+    ->symbol
+
+   *Symbol:In JavaScript and TypeScript, Symbol is a primitive data type used to create unique identifiers.
+           Even if two symbols have the same value, they are always unique.
+->Object Types:
+    ->Array, 
+    ->Tuple, 
+    ->Object
+
+->Special Types:
+    ->any
+    ->unknown
+    ->void
+    ->never
+
+->Advanced Types:
+    ->union
+    ->intersection
+    ->Type Alias
+    ->Enum
+    ->Literal Types
+
+->Function Types:
+    ->Defines the type of function. 
+
+=================================================
+
+*Number Data type:
+    ->Apply number data type
+    ->Redeclare issue
+    ->How to add number with data type
+    ->How to use binary and dexadecimal numbers
+    ->convert string to number
+    ->Type Inference with number
+    ->Decimal with number data type.
+
+*String and Boolean Data Type:
+    ->Apply string data type
+    ->Ways to define String
+    ->Convert in String Data type
+    ->Apply boolean values
+    ->Possible boolean values
+    ->Inference and declaration issues
+    ->Run with html file.
+
+*Null and Undefined:
+    undefined means a variable is declared but not assigned any value, while null is an intentionally assigned empty value by the developer.
+    ->what is null Data type
+    ->How to use it. 
+    ->What is undefined Data type
+    ->How to use 
+    ->Possible values.
+
+*TypeScript Config File:
+    ->How to generate config file (tsc --init)
+    ->Use of config file
+    ->convert all TS file to js together
+    ->common use of config
+ 
+ *BigInt Data Type:
+    ->What is bigint
+        -bigint is a data type used to store very large integers that cannot be safely stored in normal number type.
+    ->When we should use it
+    ->Example
+    ->Mising issue
+
+*Symbol Data Type:
+    ->What is Symbol Data Type:
+        -Symbol is a primitive data type in JavaScript and TypeScript used to create unique identifiers.
+    ->How to use it.
+    ->Example 
+    ->Where we can use it
+
+
+*Array Data Types:
+------------------
+    ->In JS:An array is a data type used to store multiple values of the same or different types in a single variable using index positions
+    ->In TypeScript, an array is a data type used to store multiple values of a specified type in a single variable 
+    ->Collection of same data type.
+    ->Pre-defined data type.
+
+*Tupple Data Type:
+-------------------
+    ->What is Tuple Data Type.
+        -A tuple is a fixed-length
+        -Ordered Collection of different data types
+        -Each element in a tupbe has a specefic type
+        -A tuple in TypeScript is a fixed-size typed array where each element has a specific data type and position.
+    ->Tuple vs Array
+    ->Where we can use it
+    
+*OBject Data type:
+------------------
+    ->What is object 
+        -In TypeScript, an object is a data type used to store related data in key-value pair format with defined property types.
+    ->Define Data type in object
+    ->Nested ovject
+
+*Any and Unknow
+---------------------
+    ->What is any data type.
+        -any is a TypeScript data type that allows a variable to hold values of any type and disables type checking for that variable.”
+    ->When to use any
+        -When migrating Javascript code to TypeScript
+        -when dealing with dynamic values from APIs.
+        -When working with third-party libraries that lack type definitios
+    ->Example
+    ->What is unknown data type
+        -unknown is a TypeScript data type used for values whose type is not known initially. Unlike any, it requires type checking before use, making it safer.
+        -The unknown type in TypeScript is similar to any , 
+        but its safer because it forces thpe checking before performing operation on the value
+
+
+
+========================================================================================
+
+*Return Type in Function:
+--------------------------
+
+
+*Never in TypeScript:
+----------------------
+    ->never is a TypeScript data type used for functions that never return a value, such as functions that throw errors or run infinitely.
+
+*Union Types:
+---------------
+    ->What is union Types
+        -Union Types in TypeScript allow a variable, parameter, or function to accept more than one data type using the pipe (|) symbol
+    ->Use union type with variable data type.
+    ->Use union type with function return type.
+    ->Use union type with function params type.
+    ->Type check with Union type.
+
+=================================================================
+*Interface:
+------------
+    ->What is Interface 
+        -An interface in TypeScript is used to define the structure of an object by specifying property names and their data types.
+    ->Define Interface
+    ->How to use Interface
+    ->Extend Interface
+
+*Intersection Types :
+-----------------------
+    ->What is Intersection Types.
+        -Intersection Types in TypeScript combine multiple types into one type using the & symbol, requiring all properties from the combined types.
+    ->How to use it with type.
+    ->How to use it with interface.
+
+*Type in TypeScript:
+---------------------
+    ->What is type.
+        -type in TypeScript is used to create custom reusable data types for variables, objects, functions, or unions
+    ->Defien Type.
+    ->How to use type.
+    ->Difference between interface and type.
+
+*Enum Data Type:
+-----------------
+    ->What is Enum Type
+        -Enum in TypeScript is a feature used to define a collection of named constant values
+    ->How to define enums
+    ->How to use enums
+
+===========================================================
+*DOM Handling and TypeCasting:
+-------------------------------
+    ->How to access Dom element.
+    ->Use Exclamatory single
+    ->TypeCasting
+     -3. Type Casting (Type Assertion) TypeScript sees it as generic HTMLElement.But .value exists only on HTMLInputElement. So we use type casting.
+     const input = document.getElementById("username") as HTMLInputElement;
+
+*Classes in TypeScript:
+------------------------
+    ->What is Classes
+        -A class in TypeScript is a blueprint for creating objects containing properties and methods
+    ->Example of Classes
+    ->Define Data type to class property and function
+
+*Access Modifiers:
+------------------
+    ->what is Access Modifiers
+        -Access modifiers in TypeScript are used to control the visibility and accessibility of class properties and methods
+    ->Public
+        -Accessible from anywhere.
+        -public is the default modifier.
+    ->Private
+        -Accessible only inside the same class.
+    ->Protected
+        -inside the class
+        -inside child classes
+
+*Inheritance In type Script:
+-----------------------------
+    ->What is Inheritance
+        -Inheritance allows one class to acquire properties and methods of another class.
+    
+*Modules in typeScript:
+-------------------------
+    ->What is modules in Ts?
+        -Modules in TypeScript are used to divide code into separate reusable files using export and import keywords.
+        -Self-contained unit of code that encapsulated related functionalities, such as classes, functions and variables.
+
+*Getter and Setter in TypeScript:
+---------------------------------
+    ->What is Getter and Example
+        -A getter in TypeScript is a special method used to retrieve class property values using the get keyword.
+    ->What is Setter and Example
+        -A setter in TypeScript is a special method used to update class property values using the set keyword.
+         
+
+*Interface With Class:(file:collegeDatats)
+-----------------------
+    ->In TypeScript, a class uses the implements keyword to follow the structure defined by an interface
+
+*Static Keyword:
+---------------------
+    -In TypeScript, the static keyword is used to create properties or methods that belong to the class itself, not to individual objects.
+    ->Why static keyword? 
+        -use to define static property and methods
+        -memory efficiency
+        -Utiity methods
+        -global constants
+    ->Advantage of Static Keyword?
+    ->How to use static property
+    ->How to use static functions
+    ->Example
+
+*Typeguard in typeScript:
+-------------------------
+    ->What is Typeguard
+        -A Type guard in typescript is a technique used to narrow down the type of a variable within a conditional block.
+        -A Type Guard is a TypeScript feature used to narrow down a variable's type at runtime, allowing safe access to type-specific properties and methods.
+    ->Types of Typeguard
+        -typeof
+        -instanceof
+        -Custom Type
+    ->Why use Type Guarda
+        -Provides better type safety
+        -Appply conditions with data type
+        -Helps typescript infer types automatically
+
+*Generic in TypeScript:
+--------------------------
+    ->what is Generic in TypeScript
+        -Generics in TypeScript allow us to create reusable components, functions, interfaces, and classes that can work with different data types while preserving type safety.
+
+*keyOf in TypeScript:
+------------------------
+    ->What is keyOf
+        -keyof is a TypeScript operator that returns a union of all property names of a given type.
+        -The keyof keywod in typescript is used to get the keys of type as a union of string
+        -It is primarily used for type safety when working with objects.
+    ->How to use object keys with keyof
+
+*Index signature in TypeScript:
+----------------------------------
+    ->What is Index Signature.
+        -An index signature in TypeScript allows you to define objects with dynamic keys while specifying the type of their values.
+    ->How to use it With Flexible Object Shapts.
+    ->How to use readonly key.
+
+*Utility types in TypeScript:
+-----------------------------
+    ->What is Utility types?
+        Utility Types are built-in TypeScript types that help transform or manipulate other types in a convenient way.
+        -Partial
+        -Required
+        -readonly
+        -Pick
+        -Omit
+        -Extract
+        -NanNullable
+        -Record
+
+*Namespaces in typescript:
+---------------------------
+    ->What is Namespaces
+        -A namespace in TypeScript is a way to organize related code under a single name and avoid naming conflicts. In modern applications, modules are generally preferred over namespaces.
+    ->Make two name space
+    ->How to run class,functions with Namespaces
+    ->How to import Namespaces
+
+
+    
+*Decorators in TypeScript:
+---------------------------
+    ->What are Decorators
+        -In typescript Decorators are a special kind of declaration that can be attached to classes, methods,properties, or parameters to modify theri behavior.
+    ->How to use it.
+    ->Example with class and property
+
+    ->Override function with Decorators in TypeScript.(decorators-with-function.ts)
+
+
+*Typed Promise in TypeScript:
+------------------------------
+    ->What is Promise
+    ->How to define type of Promise
+    ->Define Custom type in Promise
+
+*API call in TypeScript:
+---------------------------
+->Write code for API call.
+->Define type for response.
+->Apply data type to API response.
+
+
+*Best Practices:
+-------------------
+    ->Do not use this
+        -Number, String,Boolean,Object
+    
+    ->user this
+        -number,string,boolean and object
+
+    
