@@ -16,12 +16,12 @@ enum Fruit{
 
 var myFruit:Fruit = Fruit.a
     myFruit= Fruit.c
-enum Rolls{
+enum Roles{
     admin,
     manager,
     qa,
     developer,
     user
 }
-var userRole:Rolls = Rolls.qa;
+var userRole:Roles = Roles.qa;
 console.log(userRole)

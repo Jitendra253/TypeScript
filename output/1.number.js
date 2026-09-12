@@ -5,8 +5,8 @@ var total = num1 + num2;
 console.log(total);
 // ->How to use binary and dexadecimal numbers
 var oct = 0o10001;
-var hexa = 0b0001;
-var binary = 0x0001;
+var binary = 0b0001;
+var hexa = 0x0001;
 console.log(oct + 10);
 //datatype conversion
 var item = 100;

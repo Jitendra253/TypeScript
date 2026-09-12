@@ -6,10 +6,9 @@ var total:number = num1 + num2;
 console.log(total)
 
 // ->How to use binary and dexadecimal numbers
-var oct:number = 0o10001;
-var hexa:number = 0b0001;
-var binary:number = 0x0001;
-
+var oct: number = 0o10001;
+var binary: number = 0b0001;
+var hexa: number = 0x0001;
 console.log(oct+10)
 
 //datatype conversion

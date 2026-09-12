@@ -22,5 +22,12 @@ var studentData1:DataType = {
 }
 
 //union can be use with type not with interface, 
+type x ={name:string}
+type y = {age:number}
+type z = x | y
+var std:z={
+    name:"JKM",
+    age:32
+}
 
 //extends can be used with interface not with type
