@@ -1,11 +1,9 @@
-var Roles;
-(function (Roles) {
-    Roles[Roles["admin"] = 0] = "admin";
-    Roles[Roles["manager"] = 1] = "manager";
-    Roles[Roles["qa"] = 2] = "qa";
-    Roles[Roles["developer"] = 3] = "developer";
-    Roles[Roles["user"] = 4] = "user";
-})(Roles || (Roles = {}));
-var userRole = Roles.qa;
-console.log(userRole);
+async function apiCallHandling() {
+    const result = await fetch('https://jsonplaceholder.typicode.com/todos/3');
+    const data = await result.json();
+    return data;
+}
+apiCallHandling().then((data) => {
+    console.log(data);
+});
 export {};

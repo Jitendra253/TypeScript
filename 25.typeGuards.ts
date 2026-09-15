@@ -20,17 +20,17 @@ function checkDataType(data:string|number){
 }
 checkDataType('jitendra')
 
-class product21{
+class Product{
     
 }
-var p1 = new product21();
-class order21{
+var p1 = new Product();
+class Order{
 
 }
-var o1 = new order21();
+var o1 = new Order();
 
-function checkDetails(data:order21 | product21){
-    if(data instanceof order21){
+function checkDetails(data:Order | Product){
+    if(data instanceof Order){
         console.log("This is a order")
     }else{
         console.log("this is a product")

@@ -1,10 +1,12 @@
-
-enum Roles{
-    admin,
-    manager,
-    qa,
-    developer,
-    user
+type ApiType = {
+    title:string,
+    completed:boolean,
 }
-var userRole:Roles = Roles.qa;
-console.log(userRole)
+async function apiCallHandling():Promise<ApiType> {
+    const result = await fetch('https://jsonplaceholder.typicode.com/todos/3')
+    const data = await result.json();
+     return data;
+}
+apiCallHandling().then((data:ApiType)=>{
+    console.log(data)
+})
